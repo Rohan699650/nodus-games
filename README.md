@@ -23,6 +23,8 @@ The platform follows a modular monorepo architecture, separating frontend applic
 - Provide an administrative console for monitoring users, games, and platform activity.
 - Support cloud deployment and continuous integration.
 
+[Nodus Games](qa.nodusgames.com)
+
 ## 🛠️ 2. Technology Stack
 
 | Category | Technologies |
